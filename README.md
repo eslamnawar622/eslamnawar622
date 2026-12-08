@@ -1,98 +1,26 @@
-Hi, I'm Eslam Nawar 👋
+# Eslam Nawar
 
-Computer Vision Engineer | Senior Electrical Power Student
-Alexandria University — Faculty of Engineering
-ROS2 · AI · Model-Based Design · Embedded Systems
+I'm a final-year Electrical Power and Machines Engineering student at Alexandria University. My main interests are control systems, motor drives and model-based development with MATLAB and Simulink.
 
-⚡ About Me
+I like taking ideas from my courses and trying them in a model or a small hardware project. I've also worked on robotics, computer vision and software testing.
 
-    🎓 Senior Electrical Power & Machines Engineering Student @ Alexandria University (GPA: 3.46)
-    🖥️ Computer Vision Engineer — building high-performance systems with CUDA, OpenCV, and Dlib
-    🤖 Robotics & AI Enthusiast — ROS2 Jazzy, Reinforcement Learning, V-SLAM, and Sensor Fusion
-    🧪 Software QA Background — DEPI certified in Software Testing (STLC, SDLC, Manual & Automation)
-    🏛️ Project Manager @ IEEE SSCS AUSC — hosting global technical webinars and student activities
-    🔧 Specialized in Model-Based Design with MATLAB/Simulink for control and autonomous systems
+[Project portfolio](https://eslamnawar-portofoilio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/eslam-abdelziz/) · [YouTube](https://www.youtube.com/@eslamnawar3020)
 
-🛠️ Tech Stack
+## Control and embedded projects
 
-AI & Computer Vision
+- **Fan-motor system identification — in progress.** I'm preparing speed sensing and Python data logging for an induction fan motor, with the aim of estimating its transfer function in MATLAB. [Photos and project notes](https://eslamnawar-portofoilio.vercel.app/#fan-motor).
+- **Root Locus and Bode analysis.** MATLAB/Simulink work exploring how gain, poles, magnitude and phase affect a system's response. [Root Locus demo](https://www.youtube.com/shorts/oYZ-rdagyPA).
+- **FIR filter on Arduino Uno.** Designed a filter in Simulink, generated code and tested it on hardware, comparing floating-point and fixed-point calculation time.
+- **ROS and Simulink.** Built a bidirectional data link between a ROS system and a Simulink model. [Demo](https://eslamnawar-portofoilio.vercel.app/#ros-simulink-full).
+- **Head-controlled wheeled robot.** Used head direction from computer vision to command a physical robot. [Three project recordings](https://eslamnawar-portofoilio.vercel.app/#head-robot).
+- **Flowcode elevator.** Contributed multi-floor control logic and soft deceleration to a team-built elevator prototype. [Project video](https://eslamnawar-portofoilio.vercel.app/#elevator).
 
-Robotics, Control & Embedded
+## Code on GitHub
 
-Web & Tools
+- [Hader attendance app](https://github.com/eslamnawar622/Hader-Attendacne-For-Windows) — a Python desktop prototype for face-recognition attendance. I'd like to develop it for university classes using the instructor's laptop.
+- [ROS 2 perception project](https://github.com/eslamnawar622/ROS2_Perception_Task) — camera, perception, behavior and monitoring nodes from a learning project.
+- [Mechatronics submission portal](https://github.com/eslamnawar622/mechatronics-portal) — a course submission form built with HTML, JavaScript and Google Apps Script.
 
-🚀 Featured Projects by Domain
-🤖 AI & Computer Vision
+I mainly use MATLAB, Simulink, Python, C, ROS 2, OpenCV, Arduino and Flowcode. Alongside my projects, I coordinate technical sessions through IEEE SSCS.
 
-AI Attendance System
-
-    Real-time face recognition using Python, OpenCV, Dlib with NVIDIA CUDA acceleration.
-    Personalized voice-greeting engine (Custom & Alexa-style).
-    Automated attendance logging to Excel/CSV.
-    Tags: Python OpenCV Dlib CUDA
-
-V-SLAM AI Proctoring System
-
-    8-node ROS2 Jazzy monitoring system to detect prohibited items (mobile phones) and camera tampering.
-    Depth-estimation algorithms to monitor student proximity to the camera.
-    Tags: ROS2 OpenCV V-SLAM
-
-Face-Controlled Humanoid Robot
-
-    Wheeled robot controlled by real-time Head-Pose Estimation (Yaw/Pitch).
-    Maps facial orientation to motion commands instantly.
-    Tags: Python OpenCV Embedded C
-
-⚡ Robotics, Control & Embedded Systems
-
-Bipedal Robot Reinforcement Learning
-
-    Trained an autonomous bipedal agent in Simulink using Reinforcement Learning to achieve stable walking and balance.
-    Tags: MATLAB Simulink RL
-
-Simulink-ROS Integration Framework
-
-    Created a bi-directional communication link between Simulink and ROS for real-time model updates and rapid control prototyping.
-    Tags: MATLAB ROS Simulink
-
-Smart Elevator Control System
-
-    Programmed multi-floor logic using Flowcode with a Soft-Stopping algorithm for smooth deceleration and safety.
-    Tags: Flowcode Embedded C
-
-🌐 Web & Productivity
-
-Mechatronics Portal
-
-    Web-based submission portal for Alexandria University students.
-    Auto-playing YouTube welcome video, image compression, and real-time progress tracking.
-    Tags: HTML CSS JavaScript
-
-🎓 Education & Certifications
-📘 Education
-
-B.Sc. Electrical Power & Machines Engineering
-
-    Alexandria University | Oct 2022 – Present
-    GPA: 3.46
-
-📜 Certifications & Training
-Program	Track / Details	Year
-DEPI — Digital Egypt Pioneers Initiative	Software Testing: STLC, SDLC, Java, Bug Report, Test Cases	2025 – 2026
-MathWorks Online Awareness Campaign	Automotive Learning Resources	2024
-🏛️ Student Activities
-
-Project Manager @ IEEE SSCS AUSC — Engineering Journeys & IEEE YouTube Channel
-
-    🌍 Hosted industry experts from Amazon UK, ABB, and Schneider Electric for technical webinars.
-    ⚡ Managed sessions on Power Electronics, Model-Based Design, and Industrial Automation.
-    🎓 Organized "Masters in Europe" session with experts from Finland to guide students on postgraduate paths.
-    🤝 Collaborated with ITI & NTI for professional training and the "Senior Before Graduation" initiative.
-
-📫 Connect With Me
-
-    💼 LinkedIn: linkedin.com/in/eslam-abdelziz
-    🎥 YouTube: youtube.com/@eslamnawar3020
-    📧 Email: eslamnowar110@gmail.com
-
-Focused on building smart autonomous solutions. ⚡
+Email: [eslamnowar110@gmail.com](mailto:eslamnowar110@gmail.com)
